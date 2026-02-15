@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "app-screenshot-tool"
+version = "0.1.0"
+description = "An MCP server that lets AI agents capture screenshots of web apps and interact with them via Playwright."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "playwright>=1.40.0",
+]
+
+[project.scripts]
+app-screenshot-tool = "app_screenshot_tool.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/app_screenshot_tool"]

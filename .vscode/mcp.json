@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "app-screenshot-tool": {
+            "command": "python",
+            "args": ["-m", "app_screenshot_tool"],
+            "env": {
+                "BROWSER": "chromium",
+                "HEADLESS": "true"
+            }
+        }
+    }
+}
